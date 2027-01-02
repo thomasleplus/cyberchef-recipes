@@ -9,7 +9,7 @@ This is the recipe to decode a JWT token. The steps are:
 1. URL decoding
 2. Base64 decoding (for each section)
 3. Remove the signature blob
-4. JSON formating (easier to read)
+4. JSON formatting (easier to read)
 
 [Try it!](<https://gchq.github.io/CyberChef/#recipe=URL_Decode(true)Fork('.','%5C%5Cn',false)From_Base64('A-Za-z0-9%2B/%3D',true,false)Filter('Line%20feed','%5E%7B.*%7D$',false)JSON_Beautify('%20%20%20%20',false,true)&input=ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnpkV0lpT2lJeE1qTTBOVFkzT0Rrd0lpd2libUZ0WlNJNklrcHZhRzRnUkc5bElpd2lhV0YwSWpveE5URTJNak01TURJeWZRLlNmbEt4d1JKU01lS0tGMlFUNGZ3cE1lSmYzNlBPazZ5SlZfYWRRc3N3NWM>)
 
@@ -24,7 +24,7 @@ This is the recipe to decode a SAML assertion. The steps are:
 1. URL decoding
 2. Base64 decoding
 3. Decompression
-4. XML formating (easier to read)
+4. XML formatting (easier to read)
 
 [Try it!](<https://gchq.github.io/CyberChef/#recipe=URL_Decode(true)From_Base64('A-Za-z0-9%2B/%3D',true,false)Raw_Inflate(0,0,'Adaptive',false,true)XML_Beautify('')Syntax_highlighter('auto%20detect')&input=aFpKQmI5c3dESVglMkZpcWE3N2RobzBreUlVMlFOaWdib05xOXhkOWhsa0dXbTFpcExzU2pGN2IlMkJ2N0tSYmh3SFpsU0slMkZSNzNIeGRWenE4Z0JMRXFqYzVyR0UwcEFDMU5MJTJGWmpUaCUyRkltbXRPcjVRSjVxN0k5VzNuWDZIdm9QS0FqWVZBak83N2sxRnZOREVlSlRQTVdrRG5CdHF2UGR5eUxKMnh2alRQQ0tFcFdpR0Jka0xvMkduMExkZ3YySUFVODNOJTJGbHRIRnVqeXhKZUZDSkc4OTdrRUlaWDhmQ3RHUFJ5MlNRU3did1B5UksxbUVycWJrYmZ6TEFBcXZwWGFqRzA3U0hhdVQ0TUphRWhXb3ZYRExpRXdIYWVmdVNnTUFQeWp4S2ZkdkhYQXdZU202TUZUQiUyQk82YzdyaEFvMmF4eiUyQnRNMTJaT3FaN3JyZURkVDFhSHFVOUYxVDVXcXMlMkZZU20xOVRlZmtjV3JIZ2lQSUFmNFlSUFd3ME9xNWRUck5KT28lMkZTTk1wbTVlUWpTMU0ybmNjWEY3TWZsQlFueXo1SmZZemluTCUyRlZzUW5aYlZrV1VmRjFXMUx5JTJGUzNTMEVCUEFiSlIzYjVQN2p5WXY1bE1sMmZEV1NUdiUyQmIlMkZQNVVzQWJ0YUZVVks4a0pWU3ByJTJCMndGMXd3MWtQbzdrdGQlMkJkWEdDcXlqblpqSzNPV2E1UWhMMHEyeFlEJTJGNXJtU093bjJQJTJCZERrJTJCVnB5YiUyQnZlUGtL>)
 
@@ -34,7 +34,7 @@ This is the recipe to decode a raw AWS Log Event. The steps are:
 
 1. Base64 decoding
 2. Decompression
-3. JSON formating (easier to read)
+3. JSON formatting (easier to read)
 
 [Try it!](<https://gchq.github.io/CyberChef/#recipe=From_Base64('A-Za-z0-9%2B/%3D',false,false)Gunzip()JSON_Beautify('%20%20%20%20',false,true)&input=SDRzSUFGUnBtbWdBLzVXUVQwK0VNQkRGdjh1Y01aYi83dDZxRkx6c2lUMXBOZzNxUUpwUVN0cWlNWVR2emxnMUdtL2VwdS8zT24xOUsyaDByaHZ3L0Q0akhLSGlaeTVQb20xNUl5QUM4emFoSlRsTzBpd3Z5cHNEaXhPU1J6TTAxaXd6RVdjMFNqckxJUWlCdGQ1aXB3aytrUDNuNHRkMHpXL3ZLbEZmTmZma2RzdVRlN1pxOXNwTXRSbzlXZ2ZIeDgrdHY1bnNBNFJMZUVDODR1US9qQ3VvbHoveC9qTlJBSytvQU45cCtrdGM1dGtoSzlLMFlJeEYzOFhRK3Q0WTJDN2JEbHc0aGQ4c0FRQUE>)
 
