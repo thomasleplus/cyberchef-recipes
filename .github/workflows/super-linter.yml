@@ -69,8 +69,6 @@ jobs:
           DEFAULT_BRANCH: main
           ENABLE_GITHUB_ACTIONS_STEP_SUMMARY: true
           ENFORCE_COMMITLINT_CONFIGURATION_CHECK: true
-          # FIXME @TL Could not find a way to make markdownlint ignore very long URLs
-          FILTER_REGEX_EXCLUDE: "(README\\.md)$"
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_ACTIONS_ZIZMOR_CONFIG_FILE: .zizmor.yml
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
